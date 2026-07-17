@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="joidelivery.application/JoiDelivery.csproj" />
+    <Project Path="joidelivery.domain/joidelivery.domain.csproj" Id="dbfa62d4-8b6e-44ef-be2c-36e29307d43b" />
+    <Project Path="joidelivery.infrastructure/joidelivery.infrastructure.csproj" Id="1e753059-9ff4-4b22-8f31-85fdbc04d434" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="joidelivery.unittest/joidelivery.unittest.csproj" Id="becb866e-138c-465d-993f-de05466f3f1a" />
+  </Folder>
+</Solution>
